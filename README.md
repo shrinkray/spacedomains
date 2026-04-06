@@ -1,15 +1,12 @@
-# 🚀 Astro Starter Pro
+# SpaceDomains
 
-**Astro Starter Pro** is a professional, open-source template for building fast websites using **[Astro 5](https://astro.build/) + [Tailwind CSS 4](https://tailwindcss.com/)**. Designed with industry best practices, optimized SEO, and a modern development experience.
+SpaceDomains is a website built with **[Astro](https://astro.build/)** and **[Tailwind CSS](https://tailwindcss.com/)**.
 
 <br>
 
-[![GitHub stars](https://badgen.net/github/stars/devgelo-labs/astro-starter-pro?icon=github&label=Star)](https://github.com/devgelo-labs/astro-starter-pro)
-[![Clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fangelop47%2Fastro-starter-template%2Fmain%2F.github%2Fdata%2Fclones.json&query=%24.count&label=Clones&color=brightgreen&style=flat-square&logo=github)](https://github.com/devgelo-labs/astro-starter-pro)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](./LICENSE)
-[![Astro](https://img.shields.io/badge/Astro-5.0-orange?style=flat-square&logo=astro)](https://astro.build/)
-[![Tailwind](https://img.shields.io/badge/Tailwind-4.0-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
-[![Maintainer](https://img.shields.io/badge/maintainer-devgelo-purple?style=flat-square)](https://github.com/devgelo-labs)
+[![Astro](https://img.shields.io/badge/Astro-orange?style=flat-square&logo=astro)](https://astro.build/)
+[![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
 
 <br>
 
@@ -31,10 +28,6 @@
 
 <br>
 
-## Demo
-
-📌 [https://astrostarterpro.com/](https://astrostarterpro.com/)
-
 ## Features
 
 - ✅ **Dark & Light Mode**: Clean implementation.
@@ -45,7 +38,7 @@
 
 <br>
 
-<img alt="Image" src="./.github/astro-starter-pro.webp" />
+<img alt="Site preview" src="./.github/astro-starter-pro.webp" />
 
 <br>
 
@@ -92,13 +85,8 @@ A quick overview of the folder structure to help you understand where everything
 To start with this project locally, clone the repository and install dependencies:
 
 ```bash
-# Clone the repository
-git clone https://github.com/devgelo-labs/astro-starter-pro.git
-
-# If you like it, don't forget to leave a star! ⭐
-cd astro-starter-pro
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 <br>
@@ -112,19 +100,18 @@ All global site information is managed in `src/config/site.ts`. Update this file
 import ogImage from "../assets/og-image.png";
 
 export const siteConfig = {
-  name: "Astro Starter Pro",
-  description:
-    "Starter template optimized for SEO and performance. A solid foundation to start your projects with best practices.",
-  url: "https://astrostarterpro.com",
+  name: "SpaceDomains",
+  description: "A fast, SEO-friendly site built with Astro and Tailwind.",
+  url: "https://spacedomains.com",
   lang: "en",
   locale: "en_US",
-  author: "Devgelo",
-  twitter: "@Devgelo",
+  author: "Gregor",
+  twitter: "",
   ogImage: ogImage,
   socialLinks: {
-    twitter: "https://twitter.com",
-    github: "https://github.com/devgelo-labs/astro-starter-pro",
-    discord: "https://discord.com",
+    twitter: "",
+    github: "",
+    discord: "",
   },
   navLinks: [
     { text: "Home", href: "/" },
@@ -189,4 +176,4 @@ This project is under the **MIT** license. See the [LICENSE](./LICENSE) file for
 
 ---
 
-Designed by [Devgelo Labs](https://github.com/devgelo-labs)
+Built by Gregor.

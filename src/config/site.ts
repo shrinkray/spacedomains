@@ -1,19 +1,18 @@
 import ogImage from "@/assets/og-image.png";
 
 export const siteConfig = {
-  name: "Astro Starter Pro",
-  description:
-    "Starter template optimized for SEO and performance. A solid foundation to start your projects with best practices.",
-  url: "https://astrostarterpro.com",
+  name: "SpaceDomains",
+  description: "A fast, SEO-friendly site built with Astro and Tailwind.",
+  url: "https://spacedomains.com",
   lang: "en",
   locale: "en_US",
-  author: "Devgelo",
-  twitter: "@Devgelo",
+  author: "Gregor",
+  twitter: "",
   ogImage: ogImage,
   socialLinks: {
-    twitter: "https://twitter.com",
-    github: "https://github.com/devgelo-labs/astro-starter-pro",
-    discord: "https://discord.com",
+    twitter: "",
+    github: "",
+    discord: "",
   },
   navLinks: [
     { text: "Home", href: "/" },
