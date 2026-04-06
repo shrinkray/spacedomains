@@ -23,7 +23,7 @@ const { container: containerClassProp = "" } = classes;
 <WidgetWrapper
   id={id}
   isDark={isDark}
-  containerClass={`min-h-[calc(100vh-72px)] flex flex-col justify-center ${containerClassProp}`}
+  containerClass={`min-h-[calc(60vh-72px)] flex flex-col justify-center ${containerClassProp}`}
   bg={bg}
   animate={animate}
 >
@@ -67,9 +67,7 @@ const { container: containerClassProp = "" } = classes;
               aria-label={action.ariaLabel}
               class="w-full sm:w-auto"
             >
-              {action.icon && (
-                <Icon name={action.icon} class="w-5 h-5 mr-2 -ml-1" />
-              )}
+              {action.icon && <Icon name={action.icon} size={20} />}
               {action.text}
             </Button>
           ))
