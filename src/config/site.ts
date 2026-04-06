@@ -1,12 +1,13 @@
 import ogImage from "@/assets/og-image.png";
+import type { NavLink } from "@/types/types";
 
 export const siteConfig = {
   name: "SpaceDomains",
-  description: "A fast, SEO-friendly site built with Astro and Tailwind.",
+  description: "Looking for a human based domain name? We're here to help.",
   url: "https://spacedomains.com",
   lang: "en",
   locale: "en_US",
-  author: "Gregor",
+  author: "Shrinkray Interactive, LLC",
   twitter: "",
   ogImage: ogImage,
   socialLinks: {
@@ -16,10 +17,7 @@ export const siteConfig = {
   },
   navLinks: [
     { text: "Home", href: "/" },
-    { text: "About", href: "/about" },
-    { text: "Services", href: "/services" },
-    { text: "Blog", href: "/blog" },
-    { text: "Contact", href: "/contact" },
-    { text: "Widgets", href: "/widgets" },
-  ],
+    { text: "Domain Services", href: "/services" },
+    { text: "Contact Us for a Quote", href: "/contact" },
+  ] as NavLink[],
 };
