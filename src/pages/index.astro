@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { siteConfig } from "@/config/site";
 import Hero from "@/components/widgets/Hero.astro";
+import Content from "@/components/widgets/Content.astro";
 const metadata = {
   title: `${siteConfig.name} — The next step for your project`,
   description: "Find a human based domain name for your project.",
@@ -12,7 +13,7 @@ const metadata = {
 <BaseLayout {metadata}>
   <Hero
     title={`Human based domains for<br class="hidden md:block" /> <span class="bg-linear-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">the rest of us</span>`}
-    tagline="Special pricing for non-tech people"
+    tagline="Verified Human Domains"
     description={`${siteConfig.description}`}
     actions={[
       {
@@ -28,6 +29,13 @@ const metadata = {
         icon: "lucide:arrow-right",
         ariaLabel: "Learn more about our services",
       },
+    ]}
+  />
+  <Content
+    tagline=""
+    title=""
+    description={[
+      "We own and manage a portfolio of domains centered on the intersection of human intelligence and artificial logic. These names are available for development or acquisition by those building the tools, ethics, and platforms of the future.",
     ]}
   />
 </BaseLayout>
